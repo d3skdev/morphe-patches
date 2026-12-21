@@ -16,10 +16,10 @@ patches {
     about {
         name = "My Patches"
         description = "Personal Morphe patches for several apps"
-        source = "git@github.com:OWNER/morphe-patches.git"
-        author = "OWNER"
+        source = "git@github.com:d3skdev/morphe-patches.git"
+        author = "d3skdev"
         contact = "na"
-        website = "https://github.com/OWNER/morphe-patches"
+        website = "https://github.com/d3skdev/morphe-patches"
         license = "GPLv3"
     }
 }

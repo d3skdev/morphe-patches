@@ -5,11 +5,11 @@ Use it next to other patch sources (for example Piko for X) in Morphe Manager.
 
 ## Add to Morphe Manager
 
-<a href="https://morphe.software/add-source?github=OWNER/morphe-patches">
+<a href="https://morphe.software/add-source?github=d3skdev/morphe-patches">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
-Or add `https://github.com/OWNER/morphe-patches` under patch sources.
+Or add `https://github.com/d3skdev/morphe-patches` under patch sources.
 To combine with another source (e.g. Piko) enable expert mode, select patches from both, and choose
 "Proceed anyway" at the multiple-bundles prompt.
 
