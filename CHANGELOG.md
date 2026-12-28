@@ -1,3 +1,9 @@
+## [1.1.1](https://github.com/d3skdev/morphe-patches/compare/v1.1.0...v1.1.1) (2026-12-28)
+
+### 🐛 Bug Fixes
+
+* **X:** Match My Patches settings to X's theme and improve contrast ([7d88e59](https://github.com/d3skdev/morphe-patches/commit/7d88e598f13c5107adfb059dd87a8fa71a503eb7))
+
 ## [1.1.0](https://github.com/d3skdev/morphe-patches/compare/v1.0.1...v1.1.0) (2026-12-28)
 
 ### ✨ New Features
