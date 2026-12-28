@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/d3skdev/morphe-patches/compare/v1.0.1...v1.1.0) (2026-12-28)
+
+### ✨ New Features
+
+* **X:** Add My Patches settings screen and Show view count ([90b9895](https://github.com/d3skdev/morphe-patches/commit/90b9895413d07f3f01dded374cd0eaac57d54bad))
+
 ## [1.0.1](https://github.com/d3skdev/morphe-patches/compare/v1.0.0...v1.0.1) (2026-12-25)
 
 ### 🐛 Bug Fixes
